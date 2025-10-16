@@ -1,0 +1,105 @@
+/* in the container the width is 500px with a border, for the margin it will go to the center and while the margin-top will help to go down the container */
+/* with a height of auto and increasing size a little bit with padding 20px; */
+.container{
+    width: 500px;
+    border-style: solid;
+    border-width: 2px;
+    height: auto;
+    margin: 0 auto;
+    margin-top: 250px;
+    border-radius: 20px;
+    padding: 20px;
+}
+/* h1 is the REGISTRATION FORM */
+h1{
+    text-align: center;
+    margin-top: 0px;
+}
+/* firstnamee is a textbox with a font of 20px and arial also with a width of 450 and center. */
+.firstnamee{
+    font-family: Arial;
+    font-size: 20px;
+    margin-left: 15px;
+    margin-top: 5px;
+    width: 450px;
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+}
+/*  same with firstnamee */
+.agee{
+    font-family: Arial;
+    font-size: 20px;
+    margin-left: 15px;
+    margin-top: 5px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 450px;
+    text-align: center;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+}
+/* vertical align middle so that they will have the same line with a select */
+.genderr{
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 20px;
+    font-family: Arial;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    vertical-align: middle;
+}
+.genderrr{
+    width: 275px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 20px;
+    vertical-align: middle;
+    text-align: center;
+}
+/* for the quote I also included vertical-align: middle */
+.quotee{
+    vertical-align: middle;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 20px;
+    font-family: Arial;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+.quote{
+    width: 270px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 15px;
+    margin-top: 20px;
+    vertical-align: middle;
+    margin-left: 20px;
+}
+/* for the button type I added transition for a hover  */
+.button-type{
+    width: 460px;
+    margin-left: 20px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: bold;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 40px;
+    transition: background-color 0.3s, color 0.3s;
+    cursor: pointer;
+}
+/* it will change the color of the button when hovering */
+.button-type:hover{
+    background-color: black;
+    color: white;
+}

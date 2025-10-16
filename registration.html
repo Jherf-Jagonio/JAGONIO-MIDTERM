@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> REGISTRATION FORM </title>
+    <link rel ="stylesheet" href="registration.css">
+
+    <body>
+      <div class="container">
+        <h1> REGISTRATION FORM </h1>
+
+        <!-- form data when i click the button -->
+        <form action="registration.php" method="POST"> 
+          
+          <!-- textboxes -->
+          <input type="text" name="first-name" placeholder="First Name" class="firstnamee">
+          <input type="number" name="age" placeholder="Age" class="agee">
+          
+          <!-- Giving a label for gender -->
+          <label for="gender" class="genderr"> Choose a Gender: </label>
+          <!-- Selecting here if its male or female -->
+           <!-- <Select> element create a drop down list -->
+          <select name="gender" id="gender" class="genderrr">
+            <!-- option value whether male or female, you can add any value like (not in the option) -->
+            <option value="male"> Male </option>
+            <option value="female"> Female </option>
+          </select>
+
+          <!-- giving also a label for quotes -->
+          <label for="quoteinlife" class="quotee"> Quote in life: </label>
+          <!-- textarea used exclusively in a comments | reviews -->
+          <textarea name="quote-in-life" id="quote-in-life" class="quote"></textarea>
+          
+          <!-- a button with a hover background of black -->
+          <button type="submit" class="button-type"> Register </button>
+
+        </form>
+      </div>
+
+    </body>
+  </head>
+</html>
